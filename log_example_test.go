@@ -1,3 +1,5 @@
+// +build !binary_log
+
 package zerolog_test
 
 import (
@@ -13,7 +15,6 @@ func ExampleNew() {
 	log := zerolog.New(os.Stdout)
 
 	log.Info().Msg("hello world")
-
 	// Output: {"level":"info","message":"hello world"}
 }
 
